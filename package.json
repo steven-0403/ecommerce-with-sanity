@@ -1,0 +1,26 @@
+{
+  "name": "modern-ecommerce-monorepo",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "ecommerce-app",
+    "sanity-workspace"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w ecommerce-app",
+    "dev:studio": "npm run dev -w sanity-workspace",
+    "dev:all": "npm run _ensure-concurrently && concurrently \"npm:dev -w ecommerce-app\" \"npm:dev -w sanity-workspace\"",
+    "build": "npm run build -w ecommerce-app",
+    "build:studio": "npm run build -w sanity-workspace",
+    "lint": "npm run lint -w ecommerce-app",
+    "test": "npm run test -w ecommerce-app",
+    "_ensure-concurrently": "node -e \"try{require('concurrently')}catch(e){process.exit(1)}\" || npm i -D concurrently && echo installed"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  },
+  "engines": {
+    "node": ">=18.17.0",
+    "npm": ">=9.0.0"
+  }
+}

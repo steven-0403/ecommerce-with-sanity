@@ -1,0 +1,69 @@
+{
+  "name": "Modern Ecommerce",
+  "short_name": "ModernShop",
+  "description": "Premium shopping experience with modern technology",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#3b82f6",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "lang": "en",
+  "categories": ["shopping", "ecommerce", "lifestyle"],
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "48x48",
+      "type": "image/x-icon",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Browse Products",
+      "short_name": "Products",
+      "description": "Browse our product catalog",
+      "url": "/products/premium-wireless-headphones"
+    },
+    {
+      "name": "Shopping Cart",
+      "short_name": "Cart", 
+      "description": "View your shopping cart",
+      "url": "/cart"
+    },
+    {
+      "name": "My Account",
+      "short_name": "Account",
+      "description": "Manage your account",
+      "url": "/dashboard"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/screenshots/desktop-home.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Homepage on desktop"
+    },
+    {
+      "src": "/screenshots/mobile-products.png", 
+      "sizes": "390x844",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Products page on mobile"
+    }
+  ],
+  "related_applications": [
+    {
+      "platform": "play",
+      "url": "https://play.google.com/store/apps/details?id=com.modernecommerce.app",
+      "id": "com.modernecommerce.app"
+    },
+    {
+      "platform": "itunes",
+      "url": "https://apps.apple.com/app/modern-ecommerce/id123456789"
+    }
+  ],
+  "prefer_related_applications": false
+} 
